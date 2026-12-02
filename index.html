@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teduh Modest | Busana muslim sehari-hari</title>
+<meta name="description" content="Busana muslim untuk dipakai setiap hari: bahan adem, potongan rapi, pesan lewat WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF0EA; --ink:#1E2B27; --muted:#5A6862; --line:#CBD2C8; --card:#F8F9F5;
+  --accent:#A8607A; --accent-ink:#fff;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#161E1B; --ink:#EAEEE7; --muted:#9BA8A1; --line:#2C3a35; --card:#1D2723;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 "Plus Jakarta Sans",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font:400 1.4rem "Young Serif",Georgia,serif;text-decoration:none}
+nav a{margin-left:20px;text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--ink)}
+.hero{padding:56px 0 40px}
+h1{font:400 clamp(2.2rem,6vw,4rem)/1.1 "Young Serif",Georgia,serif;margin:0 0 20px;max-width:14ch}
+.hero p{max-width:46ch;color:var(--muted);margin:0 0 28px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:13px 26px;border-radius:999px;text-decoration:none;font-weight:700;transition:filter .2s}
+.btn:hover{filter:brightness(.92)}
+.swatches{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+.sw{border:2px solid transparent;background:none;padding:0;cursor:pointer;text-align:left;font:inherit;color:var(--muted)}
+.sw i{display:block;width:84px;height:84px;border-radius:50% 50% 8px 8px;background:var(--c)}
+.sw span{display:block;margin-top:6px;font-size:.85rem}
+.sw[aria-pressed="true"]{color:var(--ink);font-weight:700}
+.sw[aria-pressed="true"] i{outline:3px solid var(--ink);outline-offset:3px}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font:400 1.8rem "Young Serif",Georgia,serif;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.item{background:var(--card);border-radius:14px;overflow:hidden}
+.item .pic{height:200px;background:var(--c);display:grid;place-items:end start;padding:12px;color:#fff;font-size:.8rem}
+.item div.t{padding:16px}
+.item h3{margin:0 0 4px;font-size:1.05rem}
+.item p{margin:0;color:var(--muted);font-size:.92rem}
+.price{display:block;margin-top:10px;font-weight:700}
+ol.steps{padding-left:20px;max-width:56ch}
+ol.steps li{margin-bottom:10px}
+footer{padding:32px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="#">Teduh Modest</a>
+    <nav><a href="#koleksi">Koleksi</a><a href="#pesan">Cara pesan</a><a href="#kontak">Kontak</a></nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Busana muslim untuk dipakai tiap hari.</h1>
+      <p>Bahan adem, potongan rapi, dan warna yang mudah dipadukan. Pilih warna favoritmu, lalu pesan langsung lewat WhatsApp.</p>
+      <a class="btn" id="cta" href="https://wa.me/6281234567890?text=Halo%20Teduh%20Modest%2C%20saya%20mau%20tanya%20koleksi" target="_blank" rel="noopener">Pesan lewat WhatsApp</a>
+      <div class="swatches" role="group" aria-label="Pilih warna">
+        <button class="sw" style="--c:#A8607A" aria-pressed="true"><i></i><span>Mauve</span></button>
+        <button class="sw" style="--c:#7F9A86" aria-pressed="false"><i></i><span>Sage</span></button>
+        <button class="sw" style="--c:#2F3F66" aria-pressed="false"><i></i><span>Indigo</span></button>
+        <button class="sw" style="--c:#B58B62" aria-pressed="false"><i></i><span>Teh tarik</span></button>
+      </div>
+    </div>
+
+    <section id="koleksi">
+      <h2>Koleksi</h2>
+      <div class="grid">
+        <article class="item"><div class="pic" style="--c:#A8607A">Foto produk</div><div class="t"><h3>Gamis harian</h3><p>Potongan longgar, bahan jatuh dan adem.</p><span class="price">Rp 000.000</span></div></article>
+        <article class="item"><div class="pic" style="--c:#7F9A86">Foto produk</div><div class="t"><h3>Set tunik dan rok</h3><p>Mudah dipadukan untuk kuliah dan kerja.</p><span class="price">Rp 000.000</span></div></article>
+        <article class="item"><div class="pic" style="--c:#2F3F66">Foto produk</div><div class="t"><h3>Koko pria</h3><p>Rapi untuk ibadah dan acara keluarga.</p><span class="price">Rp 000.000</span></div></article>
+        <article class="item"><div class="pic" style="--c:#B58B62">Foto produk</div><div class="t"><h3>Hijab segi empat</h3><p>Tidak menerawang, mudah dibentuk.</p><span class="price">Rp 000.000</span></div></article>
+      </div>
+    </section>
+
+    <section id="pesan">
+      <h2>Cara pesan</h2>
+      <ol class="steps">
+        <li>Pilih produk dan warna di halaman ini.</li>
+        <li>Klik tombol WhatsApp, lalu kirim produk, ukuran, dan alamatmu.</li>
+        <li>Transfer sesuai total pesanan. Barang kami kirim setelah pembayaran dikonfirmasi.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer id="kontak">
+    <p>Teduh Modest &middot; Semarang, Jawa Tengah<br>
+    WhatsApp: <a href="https://wa.me/6281234567890">0812-3456-7890</a> &middot; Instagram: <a href="https://instagram.com/teduh.modest">@teduh.modest</a></p>
+    <p>Nama brand, harga, kontak, dan foto di halaman ini masih contoh. Ganti sebelum dipublikasikan.</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btns=document.querySelectorAll('.sw');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      root.style.setProperty('--accent', getComputedStyle(b).getPropertyValue('--c').trim());
+    });
+  });
+})();
+</script>
+</body>
+</html>
